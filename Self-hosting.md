@@ -1,5 +1,3 @@
-# Self-hosting
-
 Inkadra runs on any machine with Docker: a VPS, a home server, a NAS. This page takes you from
 an empty folder to your first sign-in, and assumes you have never used Docker Compose.
 

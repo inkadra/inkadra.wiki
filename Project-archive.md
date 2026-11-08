@@ -1,5 +1,3 @@
-# Project archive format (version 1)
-
 An Inkadra project archive is a zip file (`.zip`, deflate or stored entries, no encryption)
 with the layout below. The schemas of every JSON entry are in
 [`packages/shared/src/project-archive.ts`](https://github.com/inkadra/inkadra/blob/main/packages/shared/src/project-archive.ts); the

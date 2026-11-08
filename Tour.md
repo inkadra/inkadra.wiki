@@ -1,5 +1,3 @@
-# A tour of Inkadra
-
 What the main tools do and where to find them. The pictures come from the sample project that
 `pnpm --filter @inkadra/e2e screenshots` builds on an empty instance: every name and image in them
 is invented.

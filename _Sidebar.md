@@ -1,4 +1,4 @@
-[Home](Home)
+<p align="center"><a href="Home"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkadra/inkadra/main/docs/assets/logo-dark.svg"><img src="https://raw.githubusercontent.com/inkadra/inkadra/main/docs/assets/logo-light.svg" alt="Inkadra" width="140"></picture></a></p>
 
 **Using Inkadra**
 
@@ -6,9 +6,9 @@
 
 **Self-hosting**
 
-- [Self hosting](Self-hosting)
+- [Installing](Self-hosting)
 - [Configuration](Configuration)
-- [Sign in](Sign-in)
+- [Sign-in](Sign-in)
 - [Reverse proxy](Reverse-proxy)
 - [Storage](Storage)
 - [Upgrades](Upgrades)
@@ -22,7 +22,7 @@
 
 **Clipper**
 
-- [Clipper privacy policy](Clipper-privacy-policy)
+- [Privacy policy](Clipper-privacy-policy)
 
 **More**
 

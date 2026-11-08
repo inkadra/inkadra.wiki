@@ -1,5 +1,3 @@
-# Upgrades
-
 Inkadra follows [semantic versioning](https://semver.org). Before 1.0, a minor version (0.2 →
 0.3) can change things you need to act on; the release notes say what. From 1.0 on, only a
 major version does.

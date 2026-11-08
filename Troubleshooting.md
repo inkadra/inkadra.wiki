@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the state of the containers and the last lines of the logs:
 
 ```sh

@@ -1,5 +1,3 @@
-# Office document previews
-
 Office previews are optional. The ordinary image and the `-media` image do not install
 LibreOffice. Without conversion, DOCX/XLSX/PPTX/ODT/ODS/ODP/CSV retain their type icon and
 original download. CSV and XLSX grid previews and first-sheet-to-table work without conversion.

@@ -1,5 +1,3 @@
-# Sign-in
-
 Out of the box people sign in with email and password. This page adds Google, your own
 OpenID Connect provider (Authentik, Keycloak, Authelia, Pocket ID, Zitadel…) and email, and
 explains invitations. Put the variables in `.env` and run `docker compose up -d` again;

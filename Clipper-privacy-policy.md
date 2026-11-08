@@ -1,5 +1,3 @@
-# Inkadra Clipper privacy policy
-
 Last updated: 6 November 2026
 
 Inkadra Clipper is a browser extension published by Matteo Maraffio. It saves images, text and

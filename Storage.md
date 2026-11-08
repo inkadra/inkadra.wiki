@@ -1,5 +1,3 @@
-# Storage
-
 Inkadra keeps three kinds of data:
 
 | What                                 | Where                                 | Back it up                              |

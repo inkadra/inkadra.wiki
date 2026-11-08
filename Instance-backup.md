@@ -1,5 +1,3 @@
-# Instance backup format (version 1)
-
 Instance backups (`inkadra-backup-<date>-<id>.zip`, administrators only) hold the database of one
 Inkadra server. They are not meant to be read by other tools; the reasons are in
 [decision 0037](https://github.com/inkadra/inkadra/blob/main/docs/decisions/0037-export-import-and-backups.md) and the schema of the manifest

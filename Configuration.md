@@ -1,5 +1,3 @@
-# Configuration
-
 Inkadra reads its settings from the environment. With Compose, put them in `.env` next to
 `compose.yaml` and run `docker compose up -d`; [`.env.example`](https://github.com/inkadra/inkadra/blob/main/.env.example) lists them with
 their defaults. Never commit or share the real `.env`.

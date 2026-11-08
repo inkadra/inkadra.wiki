@@ -1,1 +1,1 @@
-This wiki is generated from [docs/](https://github.com/inkadra/inkadra/tree/main/docs) in the repository: to change a page, open a pull request there.
+<sub>This wiki is generated from <a href="https://github.com/inkadra/inkadra/tree/main/docs">docs/</a>: to change a page, open a pull request there. · <a href="https://github.com/inkadra/inkadra">Repository</a> · <a href="https://github.com/inkadra/inkadra/releases">Releases</a> · Licensed under AGPL-3.0 and MPL-2.0</sub>

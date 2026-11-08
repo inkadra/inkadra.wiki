@@ -1,5 +1,3 @@
-# Reverse proxy
-
 Inkadra does not serve HTTPS itself: a reverse proxy in front of it does. Whatever you use, the
 proxy must
 1. serve Inkadra on its own (sub)domain over HTTPS, the same address as `PUBLIC_URL`, at the
