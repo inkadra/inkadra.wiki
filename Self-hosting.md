@@ -13,6 +13,7 @@ release are marked below and in [Upgrades](Upgrades#after-090-current-main).
 | [Upgrades](Upgrades)               | Versions, updating, verifying images                 |
 | [Troubleshooting](Troubleshooting) | What to check when something does not work           |
 | [Office previews](Office-previews)          | The optional LibreOffice worker                      |
+| [Capacity](https://github.com/inkadra/inkadra/blob/main/docs/self-hosting/capacity.md)               | Load test presets, how to run it, measured numbers   |
 
 ## What you need
 
