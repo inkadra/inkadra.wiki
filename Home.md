@@ -12,7 +12,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkadra/inkadra/main/docs/screenshots/readme/board-dark.png"><img src="https://raw.githubusercontent.com/inkadra/inkadra/main/docs/screenshots/readme/board-light.png" alt="A moodboard in Inkadra: notes, film stills, a column of references, a colour palette and a checklist on an infinite canvas"></picture></p>
 
-Inkadra is a free, open source visual workspace for people who make films and photographs: moodboards, storyboards, shot lists and client review on an infinite canvas, running on your own server.
+Inkadra is a free, open source workspace for people who make films and photographs: moodboards, storyboards, shot lists, set plans and client review on an infinite canvas, on your own server. Try it on the [public demo](https://demo.inkadra.com), with no account.
 
 ## Start here
 
@@ -60,3 +60,5 @@ Inkadra is a free, open source visual workspace for people who make films and ph
 - **Questions and ideas:** [Discussions](https://github.com/inkadra/inkadra/discussions)
 - **Bugs:** [Issues](https://github.com/inkadra/inkadra/issues)
 - **Security problems:** [Security policy](https://github.com/inkadra/inkadra/blob/main/SECURITY.md)
+
+Tell us what works and what doesn't in [Discussions](https://github.com/inkadra/inkadra/discussions) or with **Report a problem** in the app. If Inkadra is useful to you, a donation on [Ko-fi](https://ko-fi.com/teovader) helps keep it going.
