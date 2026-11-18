@@ -36,7 +36,7 @@ in Settings override them.
 
 | Variable                                                 | Default              | Meaning                                                                                                                                    |
 | -------------------------------------------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `PRODUCTION_BOARD_MOVE`                                  | `true`               | `true` or `false` only. Move existing shooting days at startup; [upgrade details](Upgrades#after-090-current-main)                      |
+| `PRODUCTION_BOARD_MOVE`                                  | `true`               | `true` or `false` only. Move existing shooting days at startup; [upgrade details](Upgrades#upgrading-to-010)                            |
 | `SKIP_PRE_MIGRATION_BACKUP`                              | `false`              | `true` or `false` only. `true` starts an upgrade without the [database backup before migrations](Upgrades#the-backup-before-an-upgrade) |
 | `BACKUP_DIR`                                             | `<DATA_DIR>/backups` | Folder of the [backups](Self-hosting#backups), for example another disk; it must be writable or the server does not start                     |
 | `BACKUP_S3_BUCKET`                                       |                      | A bucket the backups are copied to once verified, whatever `STORAGE_DRIVER` is. See [Backups](Self-hosting#a-bucket-for-backups)              |
@@ -126,8 +126,8 @@ installation. See [demo configuration](https://github.com/inkadra/inkadra/blob/m
 
 ## Media previews
 
-Media tools are included in standard builds after 0.9.0; that release needs `0.9.0-media`
-(see [The image](Self-hosting#the-image)). Current `main` adds the controls below.
+Media tools are included in standard images from 0.10.0; 0.9.0 needs `0.9.0-media`
+(see [The image](Self-hosting#the-image)). 0.10 adds the controls below.
 
 In **Settings → Video**, administrators choose Light, Balanced (default) or High quality,
 resolutions to store, and whether to encode while someone watches. By default, 480p, 720p and
@@ -298,7 +298,7 @@ These change `compose.yaml` itself. They reach the container too, which ignores 
 
 | Variable                  | Default                   | Meaning                                                                        |
 | ------------------------- | ------------------------- | ------------------------------------------------------------------------------ |
-| `INKADRA_TAG`             | `latest`                  | Image tag: a version such as `0.9.0` (recommended), `latest` or `edge`         |
+| `INKADRA_TAG`             | `latest`                  | Image tag: a version such as `0.10.0` (recommended), `latest` or `edge`        |
 | `INKADRA_IMAGE`           | `ghcr.io/inkadra/inkadra` | Image name, for a mirror or your own build                                     |
 | `INKADRA_ENV_FILE`        | `.env`                    | File whose lines reach the container; set it when you use `--env-file`         |
 | `INKADRA_PORT`            | `3000`                    | Host port of the web app                                                       |
